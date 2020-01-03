@@ -1,0 +1,12 @@
+# **PRA2_JdM wiki**
+
+## **Componentes del grupo**
+El trabajo ha sido realizado de forma individual por Jordi de Mas.
+
+
+## **Ficheros contenidos en el proyecto GitHub**
+
+**"Jordi_de_Mas_Practica_2.pdf"**: Fichero que contiene las respuestas a las preguntas de la Práctica 2.
+**"PRA2_JdM_code.py"**: Fichero con el código python realizado para esta práctica.
+**"README.md"**: Fichero con una breve descripción del trabajo y los componentes del grupo.
+
