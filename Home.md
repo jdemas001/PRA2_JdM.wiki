@@ -16,3 +16,6 @@ El trabajo ha sido realizado de forma individual por Jordi de Mas.
 
 ** Los ficheros test y train originales (bajados de Kaggle).
 
+** Los ficheros train y test finales con las transformaciones realizadas en el transcurso del ejercicio.
+
+** El fichero con las predicciones.
